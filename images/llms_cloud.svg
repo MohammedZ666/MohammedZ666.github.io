@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" rx="6" fill="#f8fafc" stroke="#e4e4e0"/>
+  <path d="M46 84 H116 A18 18 0 0 0 116 48 A24 24 0 0 0 70 40 A20 20 0 0 0 46 84 Z" fill="#dbeafe" stroke="#1772d0" stroke-width="1.8"/>
+  <text x="80" y="68" font-family="Lato, sans-serif" font-size="12" font-weight="700" fill="#1772d0" text-anchor="middle">LLM</text>
+  <text x="80" y="126" font-family="Lato, sans-serif" font-size="11" font-weight="700" fill="#000" text-anchor="middle">LLMs in Cloud</text>
+  <text x="80" y="141" font-family="Lato, sans-serif" font-size="10" fill="#555" text-anchor="middle">Architecture &amp; Inference</text>
+</svg>
